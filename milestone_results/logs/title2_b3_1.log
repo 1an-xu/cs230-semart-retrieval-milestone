@@ -1,0 +1,10 @@
+/opt/pytorch/lib64/python3.13/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Loading weights:   0%|          | 0/590 [00:00<?, ?it/s]Loading weights:  22%|██▏       | 130/590 [00:00<00:00, 1299.31it/s]Loading weights:  54%|█████▍    | 318/590 [00:00<00:00, 1640.64it/s]Loading weights:  97%|█████████▋| 572/590 [00:00<00:00, 2026.97it/s]Loading weights: 100%|██████████| 590/590 [00:00<00:00, 1899.14it/s]
+trainable 2162689
+epoch 0 (frozen) val 394.0 {'R@1': np.float64(44.059869036482695), 'R@5': np.float64(73.05893358278766), 'R@10': np.float64(82.78765201122545), 'MedR': 2.0} {'R@1': np.float64(40.598690364826936), 'R@5': np.float64(70.90739008419084), 'R@10': np.float64(82.60056127221702), 'MedR': 2.0}
+epoch 1 loss 0.942 val rsum 446.1 t2i R@1 52.9 R@10 89.1 i2t R@1 51.9 R@10 90.3 (13 min)
+epoch 2 loss 0.675 val rsum 457.1 t2i R@1 54.2 R@10 90.3 i2t R@1 53.7 R@10 91.6 (25 min)
+epoch 3 loss 0.554 val rsum 463.4 t2i R@1 56.2 R@10 91.7 i2t R@1 54.0 R@10 91.9 (38 min)
+epoch 4 loss 0.484 val rsum 467.5 t2i R@1 58.0 R@10 92.0 i2t R@1 54.9 R@10 92.4 (50 min)
+epoch 5 loss 0.419 val rsum 470.9 t2i R@1 57.0 R@10 92.5 i2t R@1 55.9 R@10 92.8 (63 min)

@@ -1,0 +1,28 @@
+epoch 1 loss 3.574 val rsum 305.3 t2i R@1 47.0 R@10 81.3 i2t R@1 15.7 R@10 50.0 diag target 1.000 same-author 0.16 mix 0.118 (9.6 min)
+/tmp/smoke_cf/fold0/seed0/DONE
+epoch 1 loss 3.841 val rsum 305.3 t2i R@1 50.0 R@10 82.0 i2t R@1 18.0 R@10 49.0 diag target 1.000 same-author 0.16 mix 0.120 (9.8 min)
+/tmp/smoke_cf/fold1/seed0/DONE
+trainable {'txt': 589824, 'tproj': 0, 'agg': 800001, 'tiles': 1980160, 'head': 393729} total 3763715
+train {'sent': (150, 16, 768), 'sent_mask': (150, 16), 'v': (150, 768), 'u': (150, 768), 'V': (150, 21, 768), 'top_t2i': (150, 64), 'top_t2i_s': (150, 64), 'top_i2t': (150, 64), 'top_i2t_s': (150, 64), 'diag': (150,), 'idx': (150,)}
+wrote /tmp/smoke_cf/d0/stage1.pt
+trainable {'txt': 589824, 'tproj': 0, 'agg': 800001, 'tiles': 1980160, 'head': 393729} total 3763715
+train {'sent': (150, 16, 768), 'sent_mask': (150, 16), 'v': (150, 768), 'u': (150, 768), 'V': (150, 21, 768), 'top_t2i': (150, 64), 'top_t2i_s': (150, 64), 'top_i2t': (150, 64), 'top_i2t_s': (150, 64), 'diag': (150,), 'idx': (150,)}
+wrote /tmp/smoke_cf/d1/stage1.pt
+trainable {'txt': 589824, 'tproj': 0, 'agg': 800001, 'tiles': 1980160, 'head': 393729} total 3763715
+train {'sent': (300, 16, 768), 'sent_mask': (300, 16), 'v': (300, 768), 'u': (300, 768), 'V': (300, 21, 768), 'top_t2i': (300, 64), 'top_t2i_s': (300, 64), 'top_i2t': (300, 64), 'top_i2t_s': (300, 64), 'diag': (300,)}
+val {'sent': (300, 16, 768), 'sent_mask': (300, 16), 'v': (300, 768), 'u': (300, 768), 'V': (300, 21, 768), 'S': (300, 300)}
+test {'sent': (300, 16, 768), 'sent_mask': (300, 16), 'v': (300, 768), 'u': (300, 768), 'V': (300, 21, 768), 'S': (300, 300)}
+wrote /tmp/smoke_cf/full/stage1.pt
+/opt/pytorch/lib64/python3.13/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+full model on its own training pairs: t2i R@1 52.3, i2t 41.3
+fold 0 (150 pairs, held out from its model): t2i R@1 58.0, i2t 46.0
+fold 1 (150 pairs, held out from its model): t2i R@1 60.0, i2t 47.3
+wrote /tmp/smoke_cf/cf.pt {'sent': (300, 16, 768), 'sent_mask': (300, 16), 'v': (300, 768), 'u': (300, 768), 'V': (300, 21, 768), 'top_t2i': (300, 64), 'top_t2i_s': (300, 64), 'top_i2t': (300, 64), 'top_i2t_s': (300, 64), 'diag': (300,), 'idx': (300,)}
+stage-1 val rsum 373.0
+epoch 1 loss 2.113 alpha 1 val rsum 372.7 t2i R@1 47.7 i2t R@1 36.3 (0.9 min)
+re-ranked text->image        all 46.7 75.7  83.7   2.0           0  None     10
+re-ranked text->image rare (188) 40.4 73.4  81.9   2.0           0  None     10
+re-ranked image->text        all 38.3 63.7  73.0   3.0           0  None     10
+re-ranked image->text rare (188) 33.0 58.5  67.0   4.0           0  None     10
+SMOKE OK

@@ -1,0 +1,91 @@
+/opt/pytorch/lib64/python3.13/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 4079.48it/s]
+[transformers] [1mCLIPTextModelWithProjection LOAD REPORT[0m from: openai/clip-vit-large-patch14
+Key                                                            | Status     |  | 
+---------------------------------------------------------------+------------+--+-
+vision_model.encoder.layers.{0...23}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.layer_norm2.weight        | UNEXPECTED |  | 
+vision_model.pre_layrnorm.bias                                 | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.layer_norm1.bias          | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.mlp.fc2.bias              | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.mlp.fc1.weight            | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.self_attn.out_proj.weight | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.layer_norm1.weight        | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.mlp.fc1.bias              | UNEXPECTED |  | 
+vision_model.post_layernorm.weight                             | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.layer_norm2.bias          | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.mlp.fc2.weight            | UNEXPECTED |  | 
+vision_model.post_layernorm.bias                               | UNEXPECTED |  | 
+vision_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+vision_model.embeddings.class_embedding                        | UNEXPECTED |  | 
+visual_projection.weight                                       | UNEXPECTED |  | 
+vision_model.pre_layrnorm.weight                               | UNEXPECTED |  | 
+vision_model.embeddings.patch_embedding.weight                 | UNEXPECTED |  | 
+logit_scale                                                    | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/392 [00:00<?, ?it/s]Loading weights: 100%|██████████| 392/392 [00:00<00:00, 4203.36it/s]
+[transformers] [1mCLIPVisionModelWithProjection LOAD REPORT[0m from: openai/clip-vit-large-patch14
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_projection.weight                                       | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+trainable {'txt': 589824, 'tproj': 0, 'agg': 800001, 'tiles': 1980160, 'head': 393729, 'vis': 1572864, 'vproj': 0} total 5336579
+/home/ec2-user/sr/ours/models.py:58: UserWarning: index_reduce() is in beta and the API may change at any time. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/cuda/Indexing.cu:1512.)
+  - torch.zeros(n, device=sc.device).index_reduce_(0, owner, sc, "amax", include_self=False)[owner]
+epoch 0 (init) val 278.0 {'R@1': np.float64(31.057062675397567), 'R@5': np.float64(55.94013096351731), 'R@10': np.float64(66.88493919550982), 'MedR': 4.0} {'R@1': np.float64(22.825070159027128), 'R@5': np.float64(45.83723105706268), 'R@10': np.float64(55.472404115996255), 'MedR': 8.0}
+epoch 1 loss 3.353 val rsum 367.9 t2i R@1 44.2 R@10 79.0 i2t R@1 36.9 R@10 73.7 diag target 1.000 same-author 0.21 mix 0.108 (7.1 min)
+epoch 2 loss 2.958 val rsum 388.1 t2i R@1 46.5 R@10 80.3 i2t R@1 42.3 R@10 77.6 diag target 1.000 same-author 0.21 mix 0.094 (14.2 min)
+epoch 3 loss 2.555 val rsum 397.8 t2i R@1 48.1 R@10 80.9 i2t R@1 45.1 R@10 79.8 diag target 1.000 same-author 0.21 mix 0.072 (21.3 min)
+epoch 4 loss 2.227 val rsum 402.2 t2i R@1 49.3 R@10 81.1 i2t R@1 45.8 R@10 80.1 diag target 1.000 same-author 0.21 mix 0.055 (28.4 min)
+epoch 5 loss 1.909 val rsum 403.3 t2i R@1 47.9 R@10 81.9 i2t R@1 45.7 R@10 80.4 diag target 1.000 same-author 0.21 mix 0.042 (35.5 min)
+epoch 6 loss 1.692 val rsum 408.0 t2i R@1 49.3 R@10 82.6 i2t R@1 46.4 R@10 81.9 diag target 1.000 same-author 0.20 mix 0.034 (42.6 min)
+epoch 7 loss 1.460 val rsum 409.2 t2i R@1 48.9 R@10 82.8 i2t R@1 46.7 R@10 81.8 diag target 1.000 same-author 0.21 mix 0.030 (49.7 min)
+epoch 8 loss 1.292 val rsum 413.4 t2i R@1 50.6 R@10 83.2 i2t R@1 47.6 R@10 83.3 diag target 1.000 same-author 0.21 mix 0.026 (56.8 min)
+epoch 9 loss 1.089 val rsum 411.1 t2i R@1 48.6 R@10 83.7 i2t R@1 46.0 R@10 82.8 diag target 1.000 same-author 0.21 mix 0.024 (63.9 min)
+epoch 10 loss 0.954 val rsum 413.8 t2i R@1 49.3 R@10 84.4 i2t R@1 46.2 R@10 83.6 diag target 1.000 same-author 0.21 mix 0.024 (70.9 min)
+epoch 11 loss 0.834 val rsum 415.4 t2i R@1 48.1 R@10 83.8 i2t R@1 48.4 R@10 83.1 diag target 1.000 same-author 0.21 mix 0.023 (78.0 min)
+epoch 12 loss 0.738 val rsum 415.2 t2i R@1 49.1 R@10 83.9 i2t R@1 47.3 R@10 83.3 diag target 1.000 same-author 0.20 mix 0.023 (85.1 min)
+epoch 13 loss 0.684 val rsum 416.1 t2i R@1 49.2 R@10 84.6 i2t R@1 47.7 R@10 82.9 diag target 1.000 same-author 0.21 mix 0.022 (92.2 min)
+epoch 14 loss 0.668 val rsum 415.6 t2i R@1 49.2 R@10 84.2 i2t R@1 47.9 R@10 82.6 diag target 1.000 same-author 0.21 mix 0.022 (99.3 min)
+epoch 15 loss 0.664 val rsum 415.7 t2i R@1 48.9 R@10 84.2 i2t R@1 48.0 R@10 82.6 diag target 1.000 same-author 0.21 mix 0.022 (106.4 min)
+  text   direction     subset  R@1  R@5  R@10  MedR  best_epoch
+masked text->image        all 44.7 71.4  79.6   2.0          13
+masked text->image rare (676) 41.1 67.5  77.2   2.0          13
+masked image->text        all 43.9 68.9  78.1   2.0          13
+masked image->text rare (676) 41.3 65.1  74.0   2.0          13
+   raw text->image        all 50.1 74.8  83.6   1.0          13
+   raw text->image rare (676) 45.7 69.2  80.0   2.0          13
+   raw image->text        all 47.1 73.3  81.3   2.0          13
+   raw image->text rare (676) 42.9 67.9  76.2   2.0          13

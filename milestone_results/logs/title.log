@@ -1,0 +1,8 @@
+vb queue stopped before its shutdown at Sat Nov  7 10:42:10 UTC 2026
+epoch 0 (init) val 445.0 {'R@1': np.float64(59.66666666666667), 'R@5': np.float64(84.66666666666667), 'R@10': np.float64(91.0), 'MedR': 1.0} {'R@1': np.float64(47.333333333333336), 'R@5': np.float64(78.0), 'R@10': np.float64(84.33333333333334), 'MedR': 2.0}
+epoch 1 loss 1.146 val rsum 465.7 t2i R@1 60.3 R@10 93.0 i2t R@1 57.3 R@10 88.7 diag target 1.000 same-author 0.15 mix 0.118 (0.0 min)
+epoch 0 (frozen) val 476.0 {'R@1': np.float64(60.66666666666667), 'R@5': np.float64(86.66666666666667), 'R@10': np.float64(94.66666666666667), 'MedR': 1.0} {'R@1': np.float64(56.99999999999999), 'R@5': np.float64(86.33333333333333), 'R@10': np.float64(90.66666666666666), 'MedR': 1.0}
+epoch 1 loss 1.125 val rsum 479.3 t2i R@1 61.7 R@10 95.0 i2t R@1 57.3 R@10 91.7 (0 min)
+=== E4_raw_title
+=== B3_raw_title
+=== TITLE QUEUE DONE at Sat Nov  7 13:58:12 UTC 2026

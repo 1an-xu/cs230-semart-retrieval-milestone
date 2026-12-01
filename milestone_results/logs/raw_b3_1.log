@@ -1,0 +1,25 @@
+/opt/pytorch/lib64/python3.13/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Loading weights:   0%|          | 0/590 [00:00<?, ?it/s]Loading weights:  56%|█████▌    | 331/590 [00:00<00:00, 3306.28it/s]Loading weights: 100%|██████████| 590/590 [00:00<00:00, 3258.36it/s]
+trainable 2162689
+epoch 0 (frozen) val 283.0 {'R@1': np.float64(27.034611786716557), 'R@5': np.float64(52.38540692235735), 'R@10': np.float64(63.79794200187091), 'MedR': 5.0} {'R@1': np.float64(27.502338634237606), 'R@5': np.float64(50.701590271281574), 'R@10': np.float64(61.55285313376988), 'MedR': 5.0}
+epoch 1 loss 1.825 val rsum 325.8 t2i R@1 34.9 R@10 68.8 i2t R@1 34.1 R@10 69.4 (13 min)
+epoch 2 loss 1.390 val rsum 344.3 t2i R@1 37.3 R@10 71.8 i2t R@1 37.5 R@10 72.1 (25 min)
+epoch 3 loss 1.217 val rsum 351.4 t2i R@1 38.4 R@10 73.6 i2t R@1 37.8 R@10 74.0 (36 min)
+epoch 4 loss 1.097 val rsum 353.9 t2i R@1 38.5 R@10 74.5 i2t R@1 38.0 R@10 74.6 (49 min)
+epoch 5 loss 0.990 val rsum 357.4 t2i R@1 37.9 R@10 76.9 i2t R@1 38.3 R@10 75.6 (61 min)
+epoch 6 loss 0.910 val rsum 359.2 t2i R@1 39.9 R@10 75.7 i2t R@1 38.7 R@10 74.9 (74 min)
+epoch 7 loss 0.822 val rsum 358.8 t2i R@1 39.0 R@10 76.1 i2t R@1 38.7 R@10 75.2 (86 min)
+epoch 8 loss 0.779 val rsum 359.9 t2i R@1 38.8 R@10 76.4 i2t R@1 38.8 R@10 75.4 (99 min)
+epoch 9 loss 0.729 val rsum 360.0 t2i R@1 38.6 R@10 76.5 i2t R@1 39.2 R@10 75.5 (111 min)
+epoch 10 loss 0.703 val rsum 359.0 t2i R@1 38.7 R@10 76.6 i2t R@1 38.2 R@10 75.4 (124 min)
+epoch 11 loss 0.685 val rsum 358.9 t2i R@1 38.6 R@10 76.8 i2t R@1 38.1 R@10 75.4 (136 min)
+  text    centring   direction  R@1  R@5  R@10  MedR  best_epoch
+masked        none text->image 35.9 61.0  71.2   3.0           9
+masked        none image->text 33.0 59.2  70.8   3.0           9
+masked train means text->image 33.2 59.4  69.5   3.0           9
+masked train means image->text 27.1 52.0  63.5   5.0           9
+   raw        none text->image 39.0 66.2  75.0   2.0           9
+   raw        none image->text 38.3 65.1  74.2   2.0           9
+   raw train means text->image 38.4 64.7  73.3   2.0           9
+   raw train means image->text 31.8 57.1  66.6   4.0           9

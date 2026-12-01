@@ -1,0 +1,26 @@
+/opt/pytorch/lib64/python3.13/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Loading weights:   0%|          | 0/590 [00:00<?, ?it/s]Loading weights:  79%|███████▉  | 467/590 [00:00<00:00, 4647.25it/s]Loading weights: 100%|██████████| 590/590 [00:00<00:00, 5225.11it/s]
+trainable 2162689
+epoch 0 (frozen) val 394.0 {'R@1': np.float64(44.059869036482695), 'R@5': np.float64(73.05893358278766), 'R@10': np.float64(82.78765201122545), 'MedR': 2.0} {'R@1': np.float64(40.598690364826936), 'R@5': np.float64(70.90739008419084), 'R@10': np.float64(82.60056127221702), 'MedR': 2.0}
+epoch 1 loss 0.947 val rsum 444.9 t2i R@1 52.6 R@10 89.7 i2t R@1 50.4 R@10 90.1 (13 min)
+epoch 2 loss 0.671 val rsum 458.8 t2i R@1 55.2 R@10 90.8 i2t R@1 54.1 R@10 91.6 (25 min)
+epoch 3 loss 0.559 val rsum 464.1 t2i R@1 57.2 R@10 91.5 i2t R@1 54.2 R@10 92.0 (38 min)
+epoch 4 loss 0.478 val rsum 471.0 t2i R@1 58.2 R@10 92.1 i2t R@1 56.0 R@10 92.7 (50 min)
+epoch 5 loss 0.414 val rsum 474.4 t2i R@1 58.6 R@10 92.5 i2t R@1 57.5 R@10 92.6 (63 min)
+epoch 6 loss 0.376 val rsum 473.5 t2i R@1 59.8 R@10 92.0 i2t R@1 57.1 R@10 92.4 (74 min)
+epoch 7 loss 0.344 val rsum 472.3 t2i R@1 58.9 R@10 92.6 i2t R@1 56.7 R@10 92.1 (87 min)
+epoch 8 loss 0.315 val rsum 475.7 t2i R@1 59.5 R@10 92.9 i2t R@1 57.9 R@10 92.6 (100 min)
+epoch 9 loss 0.290 val rsum 476.2 t2i R@1 59.2 R@10 93.3 i2t R@1 57.6 R@10 92.9 (112 min)
+epoch 10 loss 0.275 val rsum 475.3 t2i R@1 59.1 R@10 92.8 i2t R@1 57.8 R@10 92.7 (125 min)
+epoch 11 loss 0.275 val rsum 475.9 t2i R@1 59.5 R@10 93.1 i2t R@1 57.2 R@10 92.7 (137 min)
+epoch 12 loss 0.275 val rsum 475.5 t2i R@1 59.2 R@10 92.9 i2t R@1 57.3 R@10 92.8 (149 min)
+  text    centring   direction  R@1  R@5  R@10  MedR  best_epoch
+masked        none text->image 52.5 83.0  90.2   1.0           9
+masked        none image->text 51.0 81.1  89.6   1.0           9
+masked train means text->image 51.1 80.7  88.9   1.0           9
+masked train means image->text 45.6 74.0  84.5   2.0           9
+   raw        none text->image 57.0 85.8  92.3   1.0           9
+   raw        none image->text 55.6 84.1  92.1   1.0           9
+   raw train means text->image 55.3 83.4  90.6   1.0           9
+   raw train means image->text 48.6 77.1  86.2   2.0           9

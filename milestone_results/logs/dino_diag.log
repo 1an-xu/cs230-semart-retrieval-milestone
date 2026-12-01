@@ -1,0 +1,15 @@
+/opt/pytorch/lib64/python3.13/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/439 [00:00<?, ?it/s]Loading weights: 100%|██████████| 439/439 [00:00<00:00, 6473.15it/s]
+dino 0
+dino 160
+dino 320
+dino 480
+dino 640
+dino 800
+dino 960
+failures 544, wrong top-1 of the same type 398
+CLIP               wrong top-1 among the true painting's 5 nearest same-type paintings:  33.9% | median percentile  94.7 | cos(true, wrong) median 0.767 vs random same-type 0.650
+DINOv2 CLS         wrong top-1 among the true painting's 5 nearest same-type paintings:  20.1% | median percentile  87.5 | cos(true, wrong) median 0.633 vs random same-type 0.491
+DINOv2 patch mean  wrong top-1 among the true painting's 5 nearest same-type paintings:  22.9% | median percentile  87.8 | cos(true, wrong) median 0.730 vs random same-type 0.602

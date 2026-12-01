@@ -1,0 +1,66 @@
+/opt/pytorch/lib64/python3.13/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 6629.42it/s]
+[transformers] [1mCLIPTextModelWithProjection LOAD REPORT[0m from: openai/clip-vit-large-patch14
+Key                                                            | Status     |  | 
+---------------------------------------------------------------+------------+--+-
+vision_model.encoder.layers.{0...23}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.self_attn.out_proj.weight | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.layer_norm1.bias          | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.mlp.fc2.weight            | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.layer_norm1.weight        | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.layer_norm2.bias          | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.mlp.fc1.bias              | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.layer_norm2.weight        | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.mlp.fc1.weight            | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+vision_model.embeddings.patch_embedding.weight                 | UNEXPECTED |  | 
+vision_model.encoder.layers.{0...23}.mlp.fc2.bias              | UNEXPECTED |  | 
+vision_model.pre_layrnorm.bias                                 | UNEXPECTED |  | 
+visual_projection.weight                                       | UNEXPECTED |  | 
+vision_model.embeddings.class_embedding                        | UNEXPECTED |  | 
+vision_model.post_layernorm.bias                               | UNEXPECTED |  | 
+vision_model.pre_layrnorm.weight                               | UNEXPECTED |  | 
+logit_scale                                                    | UNEXPECTED |  | 
+vision_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+vision_model.post_layernorm.weight                             | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+trainable {'txt': 589824, 'tproj': 0, 'agg': 800001, 'tiles': 1980160, 'head': 393729} total 3763715
+/home/ec2-user/sr/ours/models.py:58: UserWarning: index_reduce() is in beta and the API may change at any time. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/cuda/Indexing.cu:1512.)
+  - torch.zeros(n, device=sc.device).index_reduce_(0, owner, sc, "amax", include_self=False)[owner]
+epoch 0 (init) val 351.6 {'R@1': np.float64(42.1889616463985), 'R@5': np.float64(70.6267539756782), 'R@10': np.float64(82.03928905519177), 'MedR': 2.0} {'R@1': np.float64(30.77642656688494), 'R@5': np.float64(57.15622076707203), 'R@10': np.float64(68.84939195509823), 'MedR': 3.0}
+[W1107 10:44:26.949694455 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 320864256 bytes (free: 156041216, total: 23686938624).
+[W1107 10:46:10.492815985 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 333447168 bytes (free: 88932352, total: 23686938624).
+[W1107 10:48:35.498935515 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 348127232 bytes (free: 174915584, total: 23686938624).
+epoch 1 loss 0.914 val rsum 441.1 t2i R@1 53.6 R@10 91.9 i2t R@1 47.1 R@10 86.0 diag target 1.000 same-author 0.21 mix 0.099 (6.8 min)
+epoch 2 loss 0.663 val rsum 461.5 t2i R@1 57.1 R@10 93.3 i2t R@1 51.5 R@10 91.4 diag target 1.000 same-author 0.21 mix 0.085 (15.0 min)
+epoch 3 loss 0.490 val rsum 469.4 t2i R@1 59.2 R@10 94.4 i2t R@1 51.7 R@10 92.1 diag target 1.000 same-author 0.21 mix 0.076 (23.2 min)
+epoch 4 loss 0.372 val rsum 468.9 t2i R@1 59.2 R@10 93.9 i2t R@1 53.0 R@10 92.0 diag target 1.000 same-author 0.21 mix 0.079 (31.4 min)
+epoch 5 loss 0.296 val rsum 475.1 t2i R@1 59.2 R@10 94.7 i2t R@1 54.7 R@10 92.8 diag target 1.000 same-author 0.21 mix 0.081 (39.6 min)
+epoch 6 loss 0.238 val rsum 477.5 t2i R@1 60.9 R@10 94.4 i2t R@1 54.9 R@10 92.9 diag target 1.000 same-author 0.20 mix 0.088 (47.8 min)
+epoch 7 loss 0.196 val rsum 479.7 t2i R@1 61.9 R@10 95.0 i2t R@1 54.9 R@10 93.4 diag target 1.000 same-author 0.21 mix 0.100 (55.9 min)
+epoch 8 loss 0.165 val rsum 482.3 t2i R@1 60.8 R@10 95.0 i2t R@1 57.0 R@10 93.7 diag target 1.000 same-author 0.21 mix 0.114 (64.1 min)
+epoch 9 loss 0.136 val rsum 484.4 t2i R@1 61.8 R@10 95.3 i2t R@1 56.6 R@10 94.0 diag target 1.000 same-author 0.21 mix 0.121 (72.3 min)
+epoch 10 loss 0.114 val rsum 489.9 t2i R@1 62.8 R@10 95.4 i2t R@1 58.9 R@10 94.7 diag target 1.000 same-author 0.22 mix 0.129 (80.4 min)
+epoch 11 loss 0.099 val rsum 491.2 t2i R@1 63.3 R@10 95.5 i2t R@1 58.7 R@10 94.3 diag target 1.000 same-author 0.21 mix 0.135 (88.6 min)
+[W1107 12:18:52.444125314 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 356515840 bytes (free: 65863680, total: 23686938624).
+epoch 12 loss 0.084 val rsum 491.3 t2i R@1 62.7 R@10 95.6 i2t R@1 59.8 R@10 93.9 diag target 1.000 same-author 0.21 mix 0.140 (96.8 min)
+epoch 13 loss 0.077 val rsum 494.1 t2i R@1 63.1 R@10 95.5 i2t R@1 60.9 R@10 95.0 diag target 1.000 same-author 0.21 mix 0.143 (105.0 min)
+epoch 14 loss 0.073 val rsum 493.3 t2i R@1 63.3 R@10 95.5 i2t R@1 60.1 R@10 94.7 diag target 1.000 same-author 0.22 mix 0.145 (113.2 min)
+epoch 15 loss 0.069 val rsum 493.6 t2i R@1 62.7 R@10 95.4 i2t R@1 60.8 R@10 94.7 diag target 1.000 same-author 0.21 mix 0.145 (121.3 min)
+  text   direction     subset  R@1  R@5  R@10  MedR  best_epoch
+masked text->image        all 56.9 84.8  92.6   1.0          13
+masked text->image rare (676) 56.8 84.2  92.5   1.0          13
+masked image->text        all 52.4 84.2  91.7   1.0          13
+masked image->text rare (676) 50.4 83.4  91.0   1.0          13
+   raw text->image        all 60.1 87.8  95.0   1.0          13
+   raw text->image rare (676) 57.7 86.5  94.4   1.0          13
+   raw image->text        all 56.7 87.5  93.1   1.0          13
+   raw image->text rare (676) 52.8 85.9  91.9   1.0          13
