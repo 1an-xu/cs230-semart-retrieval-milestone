@@ -4,12 +4,12 @@ i.e. before tag `milestone` / commit f6ff5d0). Nothing from after the milestone 
 out/b3_raw/                 B3 baseline, names kept, seeds 0-2
 out/ours/E4_raw/            E4, names kept, seeds 0-2
 out/ours/E4_raw_hn/         E4 + HN-NCE, seeds 0-2
+out/ours/E0_raw/ E1_raw/ E3_raw/  Table 2 ablations, seeds 0-2
 out/ours/E4_nolocal_raw/    Table 2 ablation, seeds 0-2
 out/ours/E4_imglora_raw/    Table 2 ablation, seed 0 (only seed fetched locally)
 out/ours/E4_imglora_hn_raw/ final model (E4 + image LoRA + HN-NCE; aws/run_imghn.sh), seeds 0-2
 out/rr/                     first re-ranker (aws/run_rr.sh), E4 seeds 0-2
-logs/                       instance logs fetched Nov 8 (incl. mainabl_*.log / ablseeds_*.log with
-                            the E0/E1/E3 _raw ablation results; those run folders were not fetched)
+logs/                       instance logs fetched Nov 8
 
 Each run folder: args.json (arguments), history.json (per-epoch val), test.csv (test metrics).
 No checkpoints or feature caches. Everything can be regenerated with the scripts at tag `milestone`.
